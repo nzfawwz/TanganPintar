@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARConfig>
+  <Tracking>
+    <ImageTarget name="bank" size="1.000000 1.500000" />
+    <ImageTarget name="tigabelas" size="1.000000 1.500000" />
+    <ImageTarget name="sembilan" size="1.000000 1.500000" />
+    <ImageTarget name="halte" size="1.000000 1.500000" />
+    <ImageTarget name="kamera" size="1.000000 1.500000" />
+    <ImageTarget name="kursi" size="1.000000 1.500000" />
+    <ImageTarget name="pisang" size="1.000000 1.500000" />
+    <ImageTarget name="rumahsakit" size="1.000000 1.500000" />
+    <ImageTarget name="kucing" size="1.000000 1.500000" />
+    <ImageTarget name="ikan" size="1.000000 1.500000" />
+    <ImageTarget name="anggur" size="1.000000 1.500000" />
+    <ImageTarget name="angka" size="1.000000 1.500000" />
+    <ImageTarget name="buah" size="1.000000 1.500000" />
+    <ImageTarget name="hewan" size="1.000000 1.500000" />
+    <ImageTarget name="sekolah" size="1.000000 1.500000" />
+    <ImageTarget name="buku" size="1.000000 1.500000" />
+    <ImageTarget name="rumah" size="1.000000 1.500000" />
+  </Tracking>
+</QCARConfig>
