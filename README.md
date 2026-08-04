@@ -45,6 +45,4 @@ QCAR/
 4. Build ke Android
 5. Jalankan aplikasi dan scan marker yang tersedia
 
-## Pengembang
 
-Nazriel Irham
